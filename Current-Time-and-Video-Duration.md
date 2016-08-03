@@ -1,10 +1,10 @@
-This was a hard one, I'll admit that.
-
 Getting the player seekbar to know the time in the video is easy
 
 `<input type="range" id="seekbar" value="0">`
 
-`video.duration` and `video.currentTime` output single digit numbers, so for the range, this works. The hard part was getting the current time and duration in **minutes** and **seconds**.
+`video.duration` and `video.currentTime` output single digit numbers, so for the range, this works. 
+
+**The hard part** was getting the current time and duration in **minutes** and **seconds**.
 
 `var minutes = parseInt(video.duration / 60, 10);`
 
