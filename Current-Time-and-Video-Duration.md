@@ -1,5 +1,3 @@
-#Current Time and Video Duration
-
 This was a hard one, I'll admit that.
 
 Getting the player seekbar to know the time in the video is easy
